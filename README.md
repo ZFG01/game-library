@@ -10,7 +10,7 @@ Keeps track of games, studios, users, and playtime.
 
 **Database design**
 
-![ER diagram](erd.png)
+![ER diagram](ERD.png)
 
 | Table | What one row is |
 |---|---|
