@@ -22,3 +22,31 @@
    Write your CREATE TABLE statements below this line.
    ========================================================================== */
 
+CREATE TABLE studios(
+  studio_id int primary key,
+  studio_name VARCHAR(60) not null,
+  studio_location VARCHAR(60)
+);
+
+CREATE TABLE games(
+  game_id int primary key,
+  game_name VARCHAR(30) not null,
+  studio_id references studios not null,
+  genre VARCHAR(30),
+  release_date DATE
+);
+
+CREATE TABLE users(
+  user_id INT primary key,
+  first_name VARCHAR(30) not null,
+  last_name VARCHAR(30) not null,
+  user_email VARCHAR(60) UNIQUE
+);
+
+CREATE TABLE Play_Sessions(
+  session_id INT  primary key,
+  user_id references users not null,
+  game_id references games not null,
+  session_date DATE not null,
+  session_length INT
+);

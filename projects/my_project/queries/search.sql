@@ -10,3 +10,13 @@
    The library version: projects/library_example/queries/search.sql
    Write your SQL below this comment. */
 
+SELECT game_id   AS id,
+       game_name     AS "Title",
+       studio_name AS "Studio",
+       genre     AS "Genre"
+FROM games
+JOIN studios ON games.studio_id = studios.studio_id
+WHERE game_name  LIKE '%' || :term || '%'
+   OR studio_name LIKE '%' || :term || '%'
+   OR genre  LIKE '%' || :term || '%'
+ORDER BY game_name;

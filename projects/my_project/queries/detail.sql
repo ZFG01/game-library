@@ -7,3 +7,11 @@
    The library version: projects/library_example/queries/detail.sql
    Write your SQL below this comment. */
 
+Select games.game_id AS id,
+       games.game_name AS "Title",
+       studios.studio_name AS "Studio",
+       games.genre AS "Genre",
+       games.release_date AS "Release Date"
+FROM games
+JOIN studios ON games.studio_id = studios.studio_id
+WHERE games.game_id = :id;

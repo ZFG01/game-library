@@ -7,3 +7,11 @@
    The library version: projects/library_example/queries/list.sql
    Write your SQL below this comment. */
 
+SELECT game_id         AS id,
+       game_name           AS "Title",
+       studio_name     AS "Studio",
+       genre           AS "Genre",
+       release_date    AS "Release Date"
+FROM games
+JOIN studios ON games.studio_id = studios.studio_id
+ORDER BY release_date DESC;

@@ -6,3 +6,10 @@
    The library version: projects/library_example/queries/report.sql
    Write your SQL below this comment. */
 
+SELECT genre               AS "Genre",
+       ROUND(AVG(play_sessions.session_length)) AS "Average Playtime (minutes)",
+       COUNT(*)            AS "Games"
+FROM games
+JOIN play_sessions ON games.game_id = play_sessions.game_id
+GROUP BY genre
+ORDER BY COUNT(*) DESC, genre;

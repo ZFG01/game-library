@@ -8,3 +8,8 @@
    The library version: projects/library_example/queries/stats.sql
    Write your SQL below this comment. */
 
+SELECT
+    (SELECT COUNT(*) FROM games)                              AS "Games",
+    (SELECT COUNT(*) FROM studios)                            AS "Studios",
+    (SELECT COUNT(*) FROM users)                            AS "Players",
+   (SELECT COUNT(*) FROM play_sessions WHERE session_date IS NOT NULL)    AS "Played Sessions";

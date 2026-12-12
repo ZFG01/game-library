@@ -6,3 +6,11 @@
    The library version: projects/library_example/queries/detail_related.sql
    Write your SQL below this comment. */
 
+select users.user_id AS id,
+-- concat first and last name into one column, with a space in between
+       users.first_name || ' ' || users.last_name AS "Player",
+       play_sessions.session_date AS "Date Played",
+       play_sessions.session_length AS "Playtime (minutes)"
+from play_sessions
+join users on play_sessions.user_id = users.user_id
+where game_id = :id
