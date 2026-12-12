@@ -3,9 +3,10 @@
 > **Students:** fill in this top section in Part 4, Step 13 of the guide. Replace everything in this box.
 
 **Live site:** https://your-app-name.onrender.com
-**Built by:** Your Name, CIS 4720
+**Built by:** Zachary Grant, CIS 4720
 
 One or two sentences about what your site keeps track of and who would use it.
+Keeps track of games, studios, users, and playtime.
 
 **Database design**
 
@@ -13,9 +14,9 @@ One or two sentences about what your site keeps track of and who would use it.
 
 | Table | What one row is |
 |---|---|
-| table_one | ... |
-| table_two | ... |
-| table_three | ... |
+| studios | studio_name |
+| games | game_name |
+| users | user_id |
 
 ---
 
